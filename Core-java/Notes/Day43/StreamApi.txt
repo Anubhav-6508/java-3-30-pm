@@ -1,0 +1,68 @@
+package com.zen.practice;
+
+import java.util.Arrays;
+import java.util.List;
+import java.util.stream.Collectors;
+
+public class FIDemo {
+	public static void main(String[] args) {
+		//  int arr[]= {1,2,3,4,5,6,7,8,9,10};
+		  // arr[]= {1,2,3,4,5,6,7,8,9,10};
+		// double arr[]= {1.1,2.1,3.2};
+		  //  Source : Arrays.stream(arr)
+	//  intermidate .filter((a)->a%2==0) .map(a->a*10)
+		//Termmination .forEach(a->System.out.println(a));
+		 // Arrays.stream(arr).filter(null)
+		// Arrays.stream(arr).filter(null)
+		
+		int arr[]= {1,2,3,4,5,6,7,8,9,10};
+//		int[] array = Arrays.stream(arr).filter((a)->a%2==0)
+//		.map(a->a*10).toArray();
+//		
+//		System.out.println(Arrays.toString(array));
+		
+	 // ArrayList<Object> collect = Arrays.stream(arr).filter((a)->a%2==0)
+//				.map(a->a*10)
+//				.collect(ArrayList::new, 
+//						ArrayList::add,
+//						ArrayList::addAll);
+//		 
+//		 System.out.println(collect);
+		
+		
+	
+//		 List<Integer> collect = Arrays.stream(arr).filter((a)->a%2==0)
+//			.map(a->a*10).boxed().collect(Collectors.toList());
+//		 System.out.println(collect);
+//		 List<Integer> list = Arrays.stream(arr).filter((a)->a%2==0)
+//			.map(a->a*10).boxed().toList();
+//		 System.out.println(list);
+//		 
+//		 double orElse = Arrays.stream(arr).average().orElse(0);
+//		 System.out.println(orElse);
+		
+//		IO.println(Arrays.stream(arr).max().orElse(0));
+//		
+//		IntSummaryStatistics summaryStatistics = Arrays.stream(arr).summaryStatistics();
+//		System.out.println(summaryStatistics);
+//		int orElse = Arrays.stream(arr).filter((a)->a%2==0)
+//				.map(a->a*10).reduce((a,b)->a+b).orElse(0);
+//		System.out.println(orElse);
+		
+//		Arrays.stream(arr).skip(3).limit(3).forEach(IO::println);
+		Arrays.stream(arr).filter((a)->a%2==0)
+		.map(a->a*10).forEach(IO::println);
+		
+		IO.print(Arrays.toString(arr));
+		
+		boolean anyMatch = Arrays.stream(arr).filter((a)->a%2==0).anyMatch(a->a>0);
+		System.out.println(anyMatch);
+		boolean allMatch = Arrays.stream(arr).filter((a)->a%2==0).allMatch(a->a>10);
+		System.out.println(allMatch);
+		
+		
+		List<Integer> list=List.of(1,3,4);
+		List<Integer> collect = list.stream().filter((a)->a%2==0).collect(Collectors.toList());
+		System.out.println(collect);
+	}
+}

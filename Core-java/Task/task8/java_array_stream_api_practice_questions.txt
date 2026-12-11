@@ -1,0 +1,106 @@
+====================================================================
+JAVA STREAM API PRACTICE QUESTIONS (ARRAYS)
+====================================================================
+
+Setup Arrays for Practice:
+1. int[] nums = {12, 5, 8, 21, 5, 30, 8, 3, 18, 1};
+2. String[] names = {"Ananya", "Rahul", "Amit", "Sneha", "Rahul", "Vikram", "Asha"};
+3. int[][] matrix = {{1, 2, 3}, {4, 5}, {6, 7, 8, 9}};
+
+--------------------------------------------------------------------
+SECTION 1: PRIMITIVE INT ARRAY (nums)
+--------------------------------------------------------------------
+
+Q1. Filtering & Printing
+    Print all numbers in `nums` that are divisible by 3 and greater than 5.
+
+Q2. Deduplicating & Sorting
+    Remove duplicates from `nums`, sort the remaining numbers in ascending
+    order, and store them in a new `int[]` array.
+
+Q3. Reverse Sorting Primitive Array
+    Remove duplicates from `nums` and sort them in descending (reverse)
+    order into a `List<Integer>`.
+
+Q4. Slicing with Skip & Limit
+    Sort `nums` in ascending order, skip the smallest 2 numbers, take the
+    next 4 numbers, and store them in an `int[]` array.
+
+Q5. Second Highest Number
+    Find the second highest unique number in `nums`. Return -1 if it does
+    not exist.
+
+Q6. Sum & Average of Condition
+    Calculate the average of all even numbers in `nums`. Return 0.0 if no
+    even numbers are found.
+
+Q7. Min, Max & Statistics
+    Find the difference between the maximum and minimum values in `nums`
+    using `IntSummaryStatistics` in a single pass.
+
+Q8. Short-Circuit Matching
+    Write three boolean checks on `nums`:
+    - Are all numbers positive (> 0)?
+    - Is any number a multiple of 15?
+    - Are none of the numbers greater than 50?
+
+Q9. Custom Reduction (Product)
+    Multiply all unique numbers in `nums` that are less than 10 using
+    `reduce()`.
+
+Q10. Range & Index Iteration
+     Using `IntStream.range()`, print only the elements located at even
+     indices (0, 2, 4, ...) of `nums`.
+
+--------------------------------------------------------------------
+SECTION 2: STRING ARRAY (names)
+--------------------------------------------------------------------
+
+Q11. Prefix Filtering & Uppercase Conversion
+     Find all unique names in `names` that start with "A", convert them
+     to uppercase, and collect them into an unmodifiable `List<String>`.
+
+Q12. Primitive Length Mapping
+     Convert the unique names in `names` into an `int[]` array containing
+     the character length of each name.
+
+Q13. Longest String Search
+     Find the longest name in `names`. If there is a tie, return the first
+     one encountered, or "None" if the array is empty.
+
+Q14. Joining Strings
+     Take all unique names from `names`, sort them alphabetically, and
+     join them into a single string separated by " | " with "[" as a
+     prefix and "]" as a suffix.
+
+Q15. Frequency Map
+     Count how many times each name appears in `names` and store the
+     result in a `Map<String, Long>`.
+
+Q16. Grouping by First Character
+     Group all unique names in `names` by their starting character into a
+     `Map<Character, List<String>>`.
+
+Q17. Partitioning by Length
+     Partition the unique names in `names` into two groups: names with
+     length > 5 (true) and length <= 5 (false), counting how many names
+     fall into each group (`Map<Boolean, Long>`).
+
+--------------------------------------------------------------------
+SECTION 3: 2D & MULTI-ARRAY OPERATIONS
+--------------------------------------------------------------------
+
+Q18. Flattening a 2D Array
+     Flatten the 2D array `matrix` into a single 1D `int[]` array containing
+     only the odd numbers.
+
+Q19. Merging & Deduplicating Two Arrays
+     Combine `int[] a = {1, 3, 5, 7}` and `int[] b = {3, 5, 8, 10}` into
+     a single sorted `int[]` array with no duplicates.
+
+Q20. Character Frequency Across String Array
+     Split every name in `names` into lowercase characters and build a
+     `Map<String, Long>` counting the total frequency of each letter
+     across the entire array.
+
+====================================================================
